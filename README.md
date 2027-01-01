@@ -38,6 +38,10 @@ Models are evaluated using accuracy, precision, recall, F1-score, and confusion 
 
 ## Project Features
 
+## Application Screenshot
+
+![Patient Readmission Prediction Streamlit Application](images/streamlit_app.png)
+
 - Data preprocessing and exploratory data analysis
 - Machine learning model training and evaluation
 - MLflow experiment tracking
