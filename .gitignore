@@ -1,0 +1,33 @@
+# Python cache
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+env/
+.venv/
+
+# MLflow tracking files
+mlruns/
+mlflow.db
+mlflow_backup.db
+
+# Environment variables and secrets
+.env
+
+# Temporary files
+*.log
+*.tmp
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# Large unused model
+models/random_forest.joblib
+# Dataset
+diabetic_data.csv
+
+# Large model
+models/random_forest.joblib
